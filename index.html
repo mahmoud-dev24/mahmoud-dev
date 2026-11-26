@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahmoud Morsy | Web Designer &amp; Data Analyst</title>
+    <meta name="description"
+        content="Mahmoud Morsy — Expert Web Designer & Data Analyst with 5+ years of experience crafting high-end digital experiences where aesthetics meet data-driven functionality.">
+    <meta name="keywords" content="Mahmoud Morsy, Web Designer, Data Analyst, UI/UX, Dashboard, Frontend Developer">
+    <meta name="author" content="Mahmoud Morsy">
+    <meta name="theme-color" content="#c5a059">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Mahmoud Morsy | Web Designer & Data Analyst">
+    <meta property="og:description" content="Expert Web Designer & Data Analyst crafting high-end digital experiences.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mahmoudmorsy.dev">
+    <meta property="og:image" content="https://mahmoudmorsy.dev/preview.jpg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mahmoud Morsy | Web Designer & Data Analyst">
+    <meta name="twitter:description"
+        content="Expert Web Designer & Data Analyst crafting high-end digital experiences.">
+
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23c5a059'/><text y='.9em' font-size='60' x='50%' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>M</text></svg>">
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Cairo:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+
+    <!-- ملف التنسيق (مربوط هنا) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ═══════════════ HEADER ═══════════════ -->
+    <header>
+        <div class="nav-wrap">
+            <a href="#hero" class="logo">Mahmoud<span>Morsy</span></a>
+            <nav id="mainNav" aria-label="Main navigation">
+                <a href="#skills" data-en="Skills" data-ar="مهاراتي">Skills</a>
+                <a href="#projects" data-en="Projects" data-ar="مشاريعي">Projects</a>
+                <a href="#about" data-en="About" data-ar="عني">About</a>
+                <a href="#testimonials" data-en="Reviews" data-ar="آراء العملاء">Reviews</a>
+                <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+                <a href="#" class="nav-login" id="navLogin" data-en="Login" data-ar="دخول">Login</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="btn-icon" onclick="toggleTheme()" title="Toggle theme" aria-label="Toggle theme">
+                    <i class="uil uil-moon" id="themeIcon"></i>
+                </button>
+                <button class="btn-outline" onclick="toggleLanguage()" id="langBtn"
+                    aria-label="Switch language">عربي</button>
+                <button class="btn-primary" onclick="openModal()" id="loginBtn" data-en="Login"
+                    data-ar="دخول">Login</button>
+                <button class="btn-icon menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false"
+                    aria-controls="mainNav">
+                    <i class="uil uil-bars" id="menuIcon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section id="hero">
+        <div class="hero-text">
+            <div class="hero-tag" data-en="Available for Freelance" data-ar="متاح للعمل الحر">Available for Freelance
+            </div>
+            <h1 data-en="Expert <em>Web Designer</em><br>&amp; Data Analyst"
+                data-ar="مصمم مواقع <em>محترف</em><br>ومحلل بيانات">
+                Expert <em>Web Designer</em><br>&amp; Data Analyst
+            </h1>
+            <p data-en="I'm <strong>Mahmoud Morsy</strong> — I craft high-end digital experiences where aesthetics meet data-driven functionality. Over 5 years turning complex data into beautiful, interactive interfaces that businesses love."
+                data-ar="أنا <strong>محمود مرسي</strong> — أصنع تجارب رقمية راقية حيث يلتقي الجمال بالوظيفة القائمة على البيانات. أكثر من 5 سنوات في تحويل البيانات المعقدة إلى واجهات تفاعلية جميلة.">
+                I'm <strong>Mahmoud Morsy</strong> — I craft high-end digital experiences where aesthetics meet
+                data-driven functionality. Over 5 years turning complex data into beautiful, interactive interfaces that
+                businesses love.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn-hero" data-en="View My Work" data-ar="أعمالي">View My Work</a>
+                <a href="#contact" class="btn-hero-ghost" data-en="Hire Me" data-ar="تواصل معي">Hire Me</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="num">50+</div>
+                    <div class="lbl" data-en="Projects Done" data-ar="مشروع منجز">Projects Done</div>
+                </div>
+                <div class="stat-item">
+                    <div class="num">30+</div>
+                    <div class="lbl" data-en="Happy Clients" data-ar="عميل سعيد">Happy Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="num">5+</div>
+                    <div class="lbl" data-en="Years Experience" data-ar="سنوات خبرة">Years Experience</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="avatar-wrap">
+                <div class="avatar-ring"></div>
+                <div class="avatar-ring2"></div>
+                <div class="avatar-box">MM</div>
+            </div>
+            <div class="social-bar">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link"
+                    aria-label="LinkedIn"><i class="uil uil-linkedin"></i></a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link"
+                    aria-label="GitHub"><i class="uil uil-github"></i></a>
+                <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="social-link"
+                    aria-label="Behance"><i class="uil uil-behance"></i></a>
+                <a href="mailto:mahmoud.dev26@gmail.com" class="social-link" aria-label="Email"><i
+                        class="uil uil-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ SKILLS ═══════════════ -->
+    <section id="skills">
+        <div class="section-head reveal">
+            <div class="section-label" data-en="What I Do" data-ar="ما أقدمه">What I Do</div>
+            <h2 class="section-title" data-en="Skills &amp; <em>Expertise</em>" data-ar="المهارات <em>والخبرات</em>">
+                Skills &amp; <em>Expertise</em></h2>
+            <p class="section-sub"
+                data-en="A full toolkit for digital excellence — from pixel-perfect design to insightful data visualization."
+                data-ar="مجموعة أدوات متكاملة للتميز الرقمي — من التصميم الدقيق إلى تصور البيانات.">A full toolkit for
+                digital excellence — from pixel-perfect design to insightful data visualization.</p>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card reveal reveal-delay-1">
+                <div class="skill-icon"><i class="uil uil-web-grid"></i></div>
+                <h3 data-en="Web Design" data-ar="تصميم المواقع">Web Design</h3>
+                <p data-en="Crafting stunning, responsive interfaces with modern design systems."
+                    data-ar="إنشاء واجهات مذهلة ومتجاوبة بأنظمة تصميم حديثة.">Crafting stunning, responsive interfaces
+                    with modern design systems.</p>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="92%"></div>
+                </div>
+            </div>
+            <div class="skill-card reveal reveal-delay-2">
+                <div class="skill-icon"><i class="uil uil-chart-bar"></i></div>
+                <h3 data-en="Data Analysis" data-ar="تحليل البيانات">Data Analysis</h3>
+                <p data-en="Transforming raw data into actionable insights with Python &amp; Power BI."
+                    data-ar="تحويل البيانات الخام إلى رؤى قابلة للتنفيذ باستخدام Python و Power BI.">Transforming raw
+                    data into actionable insights with Python &amp; Power BI.</p>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="88%"></div>
+                </div>
+            </div>
+            <div class="skill-card reveal reveal-delay-3">
+                <div class="skill-icon"><i class="uil uil-pen"></i></div>
+                <h3 data-en="UI/UX Design" data-ar="تصميم تجربة المستخدم">UI/UX Design</h3>
+                <p data-en="User-centered design with Figma — wireframes to high-fidelity prototypes."
+                    data-ar="تصميم يركز على المستخدم باستخدام Figma — من الهيكل الأولي إلى النموذج النهائي.">
+                    User-centered design with Figma — wireframes to high-fidelity prototypes.</p>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="85%"></div>
+                </div>
+            </div>
+            <div class="skill-card reveal reveal-delay-1">
+                <div class="skill-icon"><i class="uil uil-dashboard"></i></div>
+                <h3 data-en="Dashboards" data-ar="لوحات التحكم">Dashboards</h3>
+                <p data-en="Interactive business dashboards with real-time data using Power BI &amp; Tableau."
+                    data-ar="لوحات أعمال تفاعلية مع بيانات في الوقت الفعلي باستخدام Power BI و Tableau.">Interactive
+                    business dashboards with real-time data using Power BI &amp; Tableau.</p>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="90%"></div>
+                </div>
+            </div>
+            <div class="skill-card reveal reveal-delay-2">
+                <div class="skill-icon"><i class="uil uil-code-branch"></i></div>
+                <h3 data-en="Frontend Dev" data-ar="تطوير الواجهات">Frontend Dev</h3>
+                <p data-en="Clean, performant code with HTML, CSS, JavaScript &amp; React."
+                    data-ar="كود نظيف وعالي الأداء باستخدام HTML و CSS و JavaScript و React.">Clean, performant code
+                    with HTML, CSS, JavaScript &amp; React.</p>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="80%"></div>
+                </div>
+            </div>
+            <div class="skill-card reveal reveal-delay-3">
+                <div class="skill-icon"><i class="uil uil-database"></i></div>
+                <h3 data-en="SQL &amp; Python" data-ar="SQL وبايثون">SQL &amp; Python</h3>
+                <p data-en="Data querying, automation, and ML pipelines with Python &amp; SQL."
+                    data-ar="استعلام البيانات والأتمتة وخطوط التعلم الآلي باستخدام Python و SQL.">Data querying,
+                    automation, and ML pipelines with Python &amp; SQL.</p>
+                <div class="skill-bar">
+                    <div class="skill-bar-fill" data-width="83%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ PROJECTS ═══════════════ -->
+    <section id="projects">
+        <div class="section-head reveal">
+            <div class="section-label" data-en="Portfolio" data-ar="أعمالي">Portfolio</div>
+            <h2 class="section-title" data-en="Featured <em>Projects</em>" data-ar="المشاريع <em>المميزة</em>">
+                Featured <em>Projects</em></h2>
+            <p class="section-sub"
+                data-en="A selection of recent work that demonstrates the intersection of beautiful design and powerful data."
+                data-ar="مجموعة من الأعمال الحديثة التي تجمع بين التصميم الجميل والبيانات القوية.">A selection of
+                recent work that demonstrates the intersection of beautiful design and powerful data.</p>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card reveal reveal-delay-1">
+                <div class="project-thumb t1">
+                    <div class="project-mock"><i class="uil uil-chart-line"></i></div>
+                </div>
+                <div class="project-tags"><span class="tag">Power BI</span><span class="tag">Dashboard</span><span
+                        class="tag">E-commerce</span></div>
+                <div class="project-body">
+                    <h3 data-en="E-commerce Analytics Dashboard" data-ar="لوحة تحليلات التجارة الإلكترونية">E-commerce
+                        Analytics Dashboard</h3>
+                    <p data-en="Real-time sales dashboard for a major retailer, tracking 2M+ transactions with predictive analytics and automated reporting."
+                        data-ar="لوحة مبيعات في الوقت الفعلي لكبير تجار التجزئة، تتتبع أكثر من 2 مليون معاملة مع تحليلات تنبؤية وتقارير آلية.">
+                        Real-time sales dashboard for a major retailer, tracking 2M+ transactions with predictive
+                        analytics and automated reporting.</p>
+                    <a href="#" class="project-link" data-en="View Project →" data-ar="عرض المشروع ←">View Project →</a>
+                </div>
+            </div>
+            <div class="project-card reveal reveal-delay-2">
+                <div class="project-thumb t2">
+                    <div class="project-mock"><i class="uil uil-hospital"></i></div>
+                </div>
+                <div class="project-tags"><span class="tag">UI/UX</span><span class="tag">React</span><span
+                        class="tag">Healthcare</span></div>
+                <div class="project-body">
+                    <h3 data-en="Healthcare Patient Portal" data-ar="بوابة مرضى الرعاية الصحية">Healthcare Patient
+                        Portal</h3>
+                    <p data-en="Full patient management system with appointment booking, lab results, and secure doctor communication."
+                        data-ar="نظام إدارة مرضى متكامل مع حجز المواعيد ونتائج المختبر وتواصل آمن مع الأطباء.">Full
+                        patient management system with appointment booking, lab results, and secure doctor
+                        communication.</p>
+                    <a href="#" class="project-link" data-en="View Project →" data-ar="عرض المشروع ←">View Project →</a>
+                </div>
+            </div>
+            <div class="project-card reveal reveal-delay-3">
+                <div class="project-thumb t3">
+                    <div class="project-mock"><i class="uil uil-building"></i></div>
+                </div>
+                <div class="project-tags"><span class="tag">Python</span><span class="tag">ML</span><span
+                        class="tag">Real Estate</span></div>
+                <div class="project-body">
+                    <h3 data-en="Real Estate Price Predictor" data-ar="متنبئ أسعار العقارات">Real Estate Price
+                        Predictor</h3>
+                    <p data-en="ML model predicting property prices with 94% accuracy using 50+ features and geospatial data analysis."
+                        data-ar="نموذج تعلم آلي يتنبأ بأسعار العقارات بدقة 94٪ باستخدام أكثر من 50 متغيراً وتحليل البيانات الجغرافية.">
+                        ML model predicting property prices with 94% accuracy using 50+ features and geospatial data
+                        analysis.</p>
+                    <a href="#" class="project-link" data-en="View Project →" data-ar="عرض المشروع ←">View Project →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ ABOUT ═══════════════ -->
+    <section id="about">
+        <div class="about-grid">
+            <div class="about-visual reveal">
+                <div class="about-stat-card">
+                    <div class="stat-num">50+</div>
+                    <div class="stat-lbl" data-en="Projects Completed" data-ar="مشروع مكتمل">Projects Completed</div>
+                </div>
+                <div class="about-stat-card">
+                    <div class="stat-num">30+</div>
+                    <div class="stat-lbl" data-en="Happy Clients" data-ar="عميل سعيد">Happy Clients</div>
+                </div>
+                <div class="about-stat-card">
+                    <div class="stat-num">5+</div>
+                    <div class="stat-lbl" data-en="Years Experience" data-ar="سنوات خبرة">Years Experience</div>
+                </div>
+                <div class="about-stat-card">
+                    <div class="stat-num">15+</div>
+                    <div class="stat-lbl" data-en="Technologies" data-ar="تقنية تُتقن">Technologies</div>
+                </div>
+            </div>
+            <div class="about-text reveal reveal-delay-2">
+                <div class="section-label" data-en="About Me" data-ar="عني">About Me</div>
+                <h2 data-en="The story behind <em>the work</em>" data-ar="القصة وراء <em>الأعمال</em>">The story
+                    behind <em>the work</em></h2>
+                <p data-en="I'm Mahmoud Morsy, a Cairo-based Web Designer and Data Analyst with over 5 years of experience helping businesses make sense of their data and build exceptional digital products."
+                    data-ar="أنا محمود مرسي، مصمم مواقع ومحلل بيانات مقيم في القاهرة، مع أكثر من 5 سنوات من الخبرة في مساعدة الشركات على فهم بياناتها وبناء منتجات رقمية استثنائية.">
+                    I'm Mahmoud Morsy, a Cairo-based Web Designer and Data Analyst with over 5 years of experience
+                    helping businesses make sense of their data and build exceptional digital products.
+                </p>
+                <p data-en="My approach combines the precision of data analysis with the creativity of design — delivering solutions that are not just beautiful, but genuinely useful and insight-driven."
+                    data-ar="يجمع نهجي بين دقة تحليل البيانات وإبداع التصميم، لتقديم حلول ليست فقط جميلة، بل مفيدة فعلاً وقائمة على الرؤية.">
+                    My approach combines the precision of data analysis with the creativity of design — delivering
+                    solutions that are not just beautiful, but genuinely useful and insight-driven.
+                </p>
+                <a href="#" class="cv-btn" download>
+                    <i class="uil uil-download-alt"></i>
+                    <span data-en="Download CV" data-ar="تحميل السيرة الذاتية">Download CV</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+    <section id="testimonials">
+        <div class="section-head reveal">
+            <div class="section-label" data-en="Client Reviews" data-ar="آراء العملاء">Client Reviews</div>
+            <h2 class="section-title" data-en="What Clients <em>Say</em>" data-ar="ماذا يقول <em>العملاء</em>">What
+                Clients <em>Say</em></h2>
+            <p class="section-sub"
+                data-en="Don't just take my word for it — hear from those I've had the pleasure of working with."
+                data-ar="لا تأخذ كلمتي فقط — اسمع ممن عملت معهم.">Don't just take my word for it — hear from those
+                I've had the pleasure of working with.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testi-card reveal reveal-delay-1">
+                <div class="stars" aria-label="5 stars">★★★★★</div>
+                <div class="testi-quote">"</div>
+                <p class="testi-text"
+                    data-en="Mahmoud transformed our messy data into a stunning Power BI dashboard. Our team now makes decisions in minutes instead of days. Exceptional work."
+                    data-ar="حوّل محمود بياناتنا الفوضوية إلى لوحة Power BI مذهلة. فريقنا الآن يتخذ قرارات في دقائق بدلاً من أيام. عمل استثنائي.">
+                    Mahmoud transformed our messy data into a stunning Power BI dashboard. Our team now makes decisions
+                    in minutes instead of days. Exceptional work.</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">AK</div>
+                    <div class="testi-info">
+                        <strong>Ahmed Khalil</strong>
+                        <span>CEO, TechVenture Egypt</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card reveal reveal-delay-2">
+                <div class="stars" aria-label="5 stars">★★★★★</div>
+                <div class="testi-quote">"</div>
+                <p class="testi-text"
+                    data-en="The patient portal Mahmoud designed exceeded all our expectations. Clean, intuitive, and patients love using it. Delivered on time and within budget."
+                    data-ar="بوابة المرضى التي صممها محمود تجاوزت كل توقعاتنا. نظيفة وبديهية والمرضى يحبون استخدامها. تم التسليم في الموعد وضمن الميزانية.">
+                    The patient portal Mahmoud designed exceeded all our expectations. Clean, intuitive, and patients
+                    love using it. Delivered on time and within budget.</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">SR</div>
+                    <div class="testi-info">
+                        <strong>Sara Rashad</strong>
+                        <span>Director, MediCare Clinics</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testi-card reveal reveal-delay-3">
+                <div class="stars" aria-label="5 stars">★★★★★</div>
+                <div class="testi-quote">"</div>
+                <p class="testi-text"
+                    data-en="Outstanding designer with a rare ability to understand both data and aesthetics. The real estate predictor tool saved us countless hours of manual valuation."
+                    data-ar="مصمم متميز بقدرة نادرة على فهم كل من البيانات والجماليات. أداة التنبؤ بالعقارات وفّرت علينا ساعات لا تحصى من التقييم اليدوي.">
+                    Outstanding designer with a rare ability to understand both data and aesthetics. The real estate
+                    predictor tool saved us countless hours of manual valuation.</p>
+                <div class="testi-author">
+                    <div class="testi-avatar">MH</div>
+                    <div class="testi-info">
+                        <strong>Mohamed Hassan</strong>
+                        <span>Founder, PropTech Arabia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ CONTACT ═══════════════ -->
+    <section id="contact">
+        <div class="contact-grid">
+            <div class="reveal">
+                <div class="section-label" data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</div>
+                <div class="contact-info">
+                    <h2 data-en="Let's work <em>together</em>" data-ar="لنعمل <em>معاً</em>">Let's work
+                        <em>together</em>
+                    </h2>
+                    <p data-en="Have a project in mind or just want to chat? I'd love to hear from you. I typically respond within 24 hours."
+                        data-ar="هل لديك مشروع في ذهنك أو تريد فقط الدردشة؟ يسعدني سماعك. عادةً ما أرد خلال 24 ساعة.">
+                        Have a project in mind or just want to chat? I'd love to hear from you. I typically respond
+                        within 24 hours.</p>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="uil uil-envelope"></i></div>
+                        <div>
+                            <div class="ci-label" data-en="Email" data-ar="البريد الإلكتروني">Email</div>
+                            <div class="ci-value ltr">mahmoud.dev26@gmail.com</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="uil uil-phone"></i></div>
+                        <div>
+                            <div class="ci-label" data-en="Phone" data-ar="الهاتف">Phone</div>
+                            <div class="ci-value ltr">01090571585</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="uil uil-map-marker"></i></div>
+                        <div>
+                            <div class="ci-label" data-en="Location" data-ar="الموقع">Location</div>
+                            <div class="ci-value" data-en="Cairo, Egypt" data-ar="القاهرة، مصر">Cairo, Egypt</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form reveal reveal-delay-2">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fname" data-en="FIRST NAME" data-ar="الاسم الأول">FIRST NAME</label>
+                        <input type="text" class="form-input" id="fname" autocomplete="given-name" placeholder="Ahmed"
+                            data-en="Ahmed" data-ar="أحمد">
+                    </div>
+                    <div class="form-group">
+                        <label for="lname" data-en="LAST NAME" data-ar="اسم العائلة">LAST NAME</label>
+                        <input type="text" class="form-input" id="lname" autocomplete="family-name" placeholder="Khalil"
+                            data-en="Khalil" data-ar="خليل">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="cemail" data-en="EMAIL ADDRESS" data-ar="البريد الإلكتروني">EMAIL ADDRESS</label>
+                    <input type="email" class="form-input" id="cemail" autocomplete="email"
+                        placeholder="ahmed@example.com" data-en="ahmed@example.com" data-ar="ahmed@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="csubject" data-en="SUBJECT" data-ar="الموضوع">SUBJECT</label>
+                    <input type="text" class="form-input" id="csubject" placeholder="Project Discussion"
+                        data-en="Project Discussion" data-ar="مناقشة مشروع">
+                </div>
+                <div class="form-group">
+                    <label for="cmessage" data-en="MESSAGE" data-ar="الرسالة">MESSAGE</label>
+                    <textarea class="form-input" id="cmessage" rows="5" placeholder="Tell me about your project..."
+                        data-en="Tell me about your project..." data-ar="حدثني عن مشروعك..."></textarea>
+                </div>
+                <button class="form-submit" onclick="sendMessage()" id="submitBtn">
+                    <i class="uil uil-message"></i>
+                    <span data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════ FOOTER ═══════════════ -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">Mahmoud<span>Morsy</span></a>
+                <p data-en="Web Designer &amp; Data Analyst crafting digital experiences that matter. Based in Cairo, available worldwide."
+                    data-ar="مصمم مواقع ومحلل بيانات يصنع تجارب رقمية مميزة. مقيم في القاهرة، متاح عالمياً.">Web
+                    Designer &amp; Data Analyst crafting digital experiences that matter. Based in Cairo, available
+                    worldwide.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-en="Navigation" data-ar="التنقل">Navigation</h4>
+                <a href="#skills" data-en="Skills" data-ar="مهاراتي">Skills</a>
+                <a href="#projects" data-en="Projects" data-ar="مشاريعي">Projects</a>
+                <a href="#about" data-en="About" data-ar="عني">About</a>
+                <a href="#testimonials" data-en="Reviews" data-ar="آراء العملاء">Reviews</a>
+                <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4 data-en="Services" data-ar="الخدمات">Services</h4>
+                <a href="#skills" data-en="Web Design" data-ar="تصميم مواقع">Web Design</a>
+                <a href="#skills" data-en="Data Analysis" data-ar="تحليل بيانات">Data Analysis</a>
+                <a href="#skills" data-en="UI/UX Design" data-ar="تصميم تجربة المستخدم">UI/UX Design</a>
+                <a href="#skills" data-en="BI Dashboards" data-ar="لوحات BI">BI Dashboards</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© <span id="year"></span> Mahmoud Morsy. <span data-en="All rights reserved."
+                    data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+            <div class="footer-social">
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
+                        class="uil uil-linkedin"></i></a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
+                        class="uil uil-github"></i></a>
+                <a href="https://behance.net" target="_blank" rel="noopener noreferrer" aria-label="Behance"><i
+                        class="uil uil-behance"></i></a>
+                <a href="mailto:mahmoud.dev26@gmail.com" aria-label="Email"><i class="uil uil-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════ LOGIN MODAL ═══════════════ -->
+    <div class="modal" id="loginModal" role="dialog" aria-labelledby="modalTitle" aria-modal="true">
+        <div class="modal-box">
+            <div class="modal-head">
+                <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+                <h2 id="modalTitle" data-en="Welcome Back" data-ar="مرحباً بعودتك">Welcome Back</h2>
+                <p data-en="Sign in to your account" data-ar="سجّل الدخول إلى حسابك">Sign in to your account</p>
+            </div>
+            <div class="modal-body">
+                <div id="loginView">
+                    <div class="form-group">
+                        <label for="mEmail" data-en="EMAIL ADDRESS" data-ar="البريد الإلكتروني">EMAIL ADDRESS</label>
+                        <input type="email" class="form-input" id="mEmail" autocomplete="email"
+                            placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="mPass" data-en="PASSWORD" data-ar="كلمة المرور">PASSWORD</label>
+                        <input type="password" class="form-input" id="mPass" autocomplete="current-password"
+                            placeholder="••••••••">
+                    </div>
+                    <button class="btn-primary" onclick="handleLogin()" id="loginSubmitBtn" data-en="Sign In"
+                        data-ar="دخول">Sign In</button>
+                    <div class="modal-divider" data-en="OR CONTINUE WITH" data-ar="أو تابع بـ">OR CONTINUE WITH</div>
+                    <button class="social-btn-modal google-btn" onclick="handleSocialLogin('Google')">
+                        <i class="uil uil-google"></i> <span data-en="Continue with Google"
+                            data-ar="تابع مع جوجل">Continue with Google</span>
+                    </button>
+                    <button class="social-btn-modal fb-btn" onclick="handleSocialLogin('Facebook')">
+                        <i class="uil uil-facebook"></i> <span data-en="Continue with Facebook"
+                            data-ar="تابع مع فيسبوك">Continue with Facebook</span>
+                    </button>
+                    <div class="modal-switch">
+                        <span data-en="Don't have an account?" data-ar="ليس لديك حساب؟">Don't have an account?</span>
+                        <span class="link" onclick="switchToRegister()" data-en="Sign Up" data-ar="سجّل">Sign Up</span>
+                    </div>
+                </div>
+                <div id="successView" class="success-view">
+                    <div class="check">✅</div>
+                    <h3 data-en="Welcome, Mahmoud!" data-ar="مرحباً، محمود!">Welcome, Mahmoud!</h3>
+                    <p data-en="Logged in successfully." data-ar="تم تسجيل الدخول بنجاح.">Logged in successfully.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" role="status" aria-live="polite"><i class="uil uil-check-circle"></i> <span id="toastMsg"></span>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
